@@ -1,0 +1,45 @@
+:root{
+  --bg0:#05070c;
+  --bg1:#070b14;
+  --panel: rgba(255,255,255,.06);
+  --panelBorder: rgba(255,255,255,.10);
+  --text: rgba(255,255,255,.92);
+  --muted: rgba(255,255,255,.60);
+  --focus: rgba(56,189,248,.95);
+  --danger: rgba(248,113,113,.95);
+  --success: rgba(16,185,129,1);
+  --shadow: 0 26px 70px rgba(0,0,0,.55);
+  --radius: 18px;
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  font-size: 16px;
+  line-height: 1.5;
+  background:
+    radial-gradient(900px 700px at 20% 20%, rgba(56,189,248,.10), transparent 60%),
+    radial-gradient(850px 650px at 80% 30%, rgba(99,102,241,.10), transparent 58%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+  overflow-x:hidden;
+}
+
+/* Subtle grid texture */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(closest-side at 50% 20%, rgba(0,0,0,.9), transparent 72%);
+  opacity:.32;
+}
+
+a{ color:inherit; }
+
